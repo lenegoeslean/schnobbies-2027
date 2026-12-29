@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Workouts in den Kalender</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<style>body{font:17px/1.5 system-ui,sans-serif;margin:0;background:#FFF5F7;color:#4E2C13;padding:40px 22px;max-width:480px;margin:auto}h1{font-size:28px;letter-spacing:-.03em;line-height:1.15;margin:0 0 10px}a{display:block;background:#4E2C13;color:#fff;text-align:center;padding:16px;border-radius:14px;font-weight:650;text-decoration:none;margin:22px 0}</style></head>
+<body><h1>Workouts in den Kalender</h1><p id="t">Tippe auf den Button und dann auf „Hinzufügen“ oder „Alle hinzufügen“.</p><a id="a" hidden>Im Kalender öffnen</a>
+<script>
+/* Die Termine stehen hinter dem # in der Adresse und werden an keinen Server geschickt. */
+try{
+  const s=decodeURIComponent(location.hash.slice(1)), a=document.getElementById('a');
+  if(!s.startsWith('BEGIN:VCALENDAR')) throw 0;
+  a.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(s); a.hidden=false;
+}catch(_){ document.getElementById('t').textContent='Hier sind keine Termine angekommen. Bitte starte noch einmal in der App unter „Planung“.'; }
+</script></body></html>

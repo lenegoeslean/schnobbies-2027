@@ -1,0 +1,17 @@
+# Rezepte, die in der App schon drin sein sollen.
+# Zeilen mit # am Anfang werden ignoriert. Rezepte mit --- trennen.
+# Neue Rezepte hier eintragen und die Datei auf GitHub hochladen: Die App übernimmt sie beim nächsten Öffnen.
+#
+# Muster:
+#
+# Lachs mit Ofengemüse
+# Kategorie: Abendessen
+# Portionen: 2
+# Zeit: 35 Minuten
+# Zutaten:
+# 300 g Lachs
+# 400 g Kartoffeln
+# 1 EL Olivenöl
+# Zubereitung:
+# Ofen auf 200 Grad vorheizen.
+# Alles 25 Minuten backen.
